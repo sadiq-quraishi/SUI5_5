@@ -1,0 +1,33 @@
+<mvc:View controllerName="com.demo.b70sapui55.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <ObjectHeader id="idObj" title="Sadiq" number="1000000" numberUnit="INR" backgroundDesign="Solid">
+                <attributes>
+                    <ObjectAttribute id="idObjatr1" title="Employee Id" text="100102">
+                    </ObjectAttribute>
+                    <ObjectAttribute id="idObjatr2" title="Designation" text="Team Lead">
+                    </ObjectAttribute>
+                </attributes>
+
+                <statuses>
+                    <ObjectStatus id="idObjsts" text="PERMINANT" state="Success"></ObjectStatus>
+                    <ObjectStatus id="idObjsts1" text="CONTRACTUAL" state="Error"></ObjectStatus>
+                </statuses>
+            </ObjectHeader>
+
+            <IconTabBar id="idIconTBar">
+                <items>
+                    <IconTabFilter id="idIconTf1" icon="sap-icon://information">
+                        <Text id="idInfo" text="I am Information Tab"></Text>
+                    </IconTabFilter>
+
+                    <IconTabFilter id="idIconTf2" icon="sap-icon://notes">
+                        <Text id="idnote" text="I am Notes Tab"></Text>
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+        </content>
+    </Page>
+</mvc:View>
